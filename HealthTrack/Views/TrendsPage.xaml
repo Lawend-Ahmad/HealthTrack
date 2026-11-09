@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HealthTrack.Views.TrendsPage"
+             Title="Trends &amp; Statistics"
+             BackgroundColor="#F8F9FA">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="16">
+
+            <HorizontalStackLayout Spacing="8" HorizontalOptions="Center">
+                <Button Text="Week" BackgroundColor="#4CAF82" TextColor="White" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Month" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+                <Button Text="3 Months" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+            </HorizontalStackLayout>
+
+            <Grid ColumnSpacing="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Frame Grid.Column="0" BackgroundColor="White" CornerRadius="12" Padding="12">
+                    <VerticalStackLayout>
+                        <Label Text="0" FontSize="24" FontAttributes="Bold"
+                               TextColor="#1A1A2E" HorizontalOptions="Center"/>
+                        <Label Text="Workouts/week" FontSize="10"
+                               TextColor="#888" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+                <Frame Grid.Column="1" BackgroundColor="White" CornerRadius="12" Padding="12">
+                    <VerticalStackLayout>
+                        <Label Text="0 km" FontSize="24" FontAttributes="Bold"
+                               TextColor="#1A1A2E" HorizontalOptions="Center"/>
+                        <Label Text="Avg distance" FontSize="10"
+                               TextColor="#888" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+                <Frame Grid.Column="2" BackgroundColor="White" CornerRadius="12" Padding="12">
+                    <VerticalStackLayout>
+                        <Label Text="0" FontSize="24" FontAttributes="Bold"
+                               TextColor="#1A1A2E" HorizontalOptions="Center"/>
+                        <Label Text="Goals active" FontSize="10"
+                               TextColor="#888" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+            <Frame BackgroundColor="White" CornerRadius="16" Padding="16">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Weight Trend" FontSize="16" FontAttributes="Bold" TextColor="#1A1A2E"/>
+                    <BoxView HeightRequest="120" BackgroundColor="#F0F0F0" CornerRadius="8"/>
+                    <Label Text="Chart will display here" FontSize="12" TextColor="#888" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" CornerRadius="16" Padding="16">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Activity Duration" FontSize="16" FontAttributes="Bold" TextColor="#1A1A2E"/>
+                    <BoxView HeightRequest="120" BackgroundColor="#F0F0F0" CornerRadius="8"/>
+                    <Label Text="Chart will display here" FontSize="12" TextColor="#888" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" CornerRadius="16" Padding="16">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Activity Breakdown" FontSize="16" FontAttributes="Bold" TextColor="#1A1A2E"/>
+                    <BoxView HeightRequest="120" BackgroundColor="#F0F0F0" CornerRadius="8"/>
+                    <Label Text="Chart will display here" FontSize="12" TextColor="#888" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

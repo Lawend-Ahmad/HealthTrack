@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HealthTrack.Views.MeasurementsPage"
+             Title="Health Measurements"
+             BackgroundColor="#F8F9FA">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="+" Clicked="OnAddClicked"/>
+    </ContentPage.ToolbarItems>
+
+    <VerticalStackLayout Padding="16" Spacing="16">
+
+        <ScrollView Orientation="Horizontal" HorizontalScrollBarVisibility="Never">
+            <HorizontalStackLayout Spacing="8">
+                <Button Text="All" BackgroundColor="#4CAF82" TextColor="White" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Weight" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Heart Rate" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Blood Pressure" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Sleep" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+            </HorizontalStackLayout>
+        </ScrollView>
+
+        <Frame BackgroundColor="White" CornerRadius="16" Padding="24">
+            <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                <Label FontSize="48" HorizontalOptions="Center"/>
+                <Label Text="No measurements yet" FontSize="18"
+                       FontAttributes="Bold" TextColor="#1A1A2E"
+                       HorizontalOptions="Center"/>
+                <Label Text="Tap + to record your first measurement"
+                       FontSize="14" TextColor="#888"
+                       HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+
+</ContentPage>

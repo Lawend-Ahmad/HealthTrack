@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HealthTrack.Views.SettingsPage"
+             Title="Settings"
+             BackgroundColor="#F8F9FA">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="16">
+
+            <Frame BackgroundColor="White" CornerRadius="16" Padding="16">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="USER PREFERENCES" FontSize="12" TextColor="#888" FontAttributes="Bold"/>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Label Text="Theme" VerticalOptions="Center"/>
+                        <Switch Grid.Column="1"/>
+                    </Grid>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" CornerRadius="16" Padding="16">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="NOTIFICATIONS" FontSize="12" TextColor="#888" FontAttributes="Bold"/>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Label Text="Measurement reminders" VerticalOptions="Center"/>
+                        <Switch Grid.Column="1"/>
+                    </Grid>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Label Text="Exercise reminders" VerticalOptions="Center"/>
+                        <Switch Grid.Column="1"/>
+                    </Grid>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Label Text="Goal reminders" VerticalOptions="Center"/>
+                        <Switch Grid.Column="1"/>
+                    </Grid>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" CornerRadius="16" Padding="16">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="DATA MANAGEMENT" FontSize="12" TextColor="#888" FontAttributes="Bold"/>
+                    <Button Text="Export Data (CSV)"
+                            BackgroundColor="Transparent" TextColor="#1A1A2E"
+                            HorizontalOptions="Start"/>
+                    <Button Text="Clear All Data"
+                            BackgroundColor="Transparent" TextColor="Red"
+                            HorizontalOptions="Start"
+                            Clicked="OnClearDataClicked"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" CornerRadius="16" Padding="16">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="ABOUT HEALTHTRACK" FontSize="12" TextColor="#888" FontAttributes="Bold"/>
+                    <Label Text="HealthTrack v1.0" FontSize="16" FontAttributes="Bold" TextColor="#1A1A2E"/>
+                    <Label Text="Personal health and wellbeing tracker" FontSize="14" TextColor="#888"/>
+                    <Label Text="⚠️ HealthTrack is for personal tracking only and does not replace professional medical advice."
+                           FontSize="12" TextColor="#888"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HealthTrack.Views.DashboardPage"
+             BackgroundColor="#F8F9FA">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="16">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Label Text="Good morning, Sam"
+                       FontSize="22" FontAttributes="Bold"
+                       TextColor="#1A1A2E"
+                       VerticalOptions="Center"/>
+                <Button Grid.Column="1" Text="👤"
+                        FontSize="22" BackgroundColor="Transparent"
+                        Clicked="OnProfileClicked"/>
+            </Grid>
+
+            <Frame BackgroundColor="#4CAF82" CornerRadius="16" Padding="16" HasShadow="True">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Today's Activity" FontSize="14" TextColor="White" Opacity="0.8"/>
+                    <Label Text="No activity recorded yet" FontSize="18"
+                           FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="Tap + to log your first activity today"
+                           FontSize="12" TextColor="White" Opacity="0.7"/>
+                </VerticalStackLayout>
+            </Frame>
+
+
+            <Frame BackgroundColor="#6C8EBF" CornerRadius="16" Padding="16" HasShadow="True">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Latest Measurement" FontSize="14" TextColor="White" Opacity="0.8"/>
+                    <Label Text="No measurements recorded" FontSize="18"
+                           FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="Go to Health tab to record one"
+                           FontSize="12" TextColor="White" Opacity="0.7"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="#F5A623" CornerRadius="16" Padding="16" HasShadow="True">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Top Goal" FontSize="14" TextColor="White" Opacity="0.8"/>
+                    <Label Text="No active goals yet" FontSize="18"
+                           FontAttributes="Bold" TextColor="White"/>
+                    <ProgressBar Progress="0" ProgressColor="White"/>
+                    <Label Text="Go to Goals tab to create one"
+                           FontSize="12" TextColor="White" Opacity="0.7"/>
+                </VerticalStackLayout>
+            </Frame>
+
+
+            <Grid ColumnSpacing="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Frame Grid.Column="0" BackgroundColor="White" CornerRadius="12" Padding="12">
+                    <VerticalStackLayout>
+                        <Label Text="0" FontSize="24" FontAttributes="Bold"
+                               TextColor="#1A1A2E" HorizontalOptions="Center"/>
+                        <Label Text="Workouts" FontSize="11"
+                               TextColor="#888" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Column="1" BackgroundColor="White" CornerRadius="12" Padding="12">
+                    <VerticalStackLayout>
+                        <Label Text="0" FontSize="24" FontAttributes="Bold"
+                               TextColor="#1A1A2E" HorizontalOptions="Center"/>
+                        <Label Text="Measurements" FontSize="11"
+                               TextColor="#888" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Column="2" BackgroundColor="White" CornerRadius="12" Padding="12">
+                    <VerticalStackLayout>
+                        <Label Text="0" FontSize="24" FontAttributes="Bold"
+                               TextColor="#1A1A2E" HorizontalOptions="Center"/>
+                        <Label Text="Goals" FontSize="11"
+                               TextColor="#888" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+
+</ContentPage>

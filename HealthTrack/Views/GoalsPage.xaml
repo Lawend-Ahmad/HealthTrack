@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HealthTrack.Views.GoalsPage"
+             Title="Goals"
+             BackgroundColor="#F8F9FA">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="+" Clicked="OnAddClicked"/>
+    </ContentPage.ToolbarItems>
+
+    <VerticalStackLayout Padding="16" Spacing="16">
+
+        <HorizontalStackLayout Spacing="8">
+            <Button Text="All" BackgroundColor="#F5A623" TextColor="White" CornerRadius="20" Padding="12,6"/>
+            <Button Text="Active" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+            <Button Text="Completed" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+            <Button Text="Paused" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+        </HorizontalStackLayout>
+
+        <Frame BackgroundColor="White" CornerRadius="16" Padding="16" HasShadow="True">
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Gain Weight" FontSize="18"
+                       FontAttributes="Bold" TextColor="#1A1A2E"/>
+                <Label Text="61 kg to 70 kg" FontSize="14" TextColor="#888"/>
+                <ProgressBar Progress="0.68" ProgressColor="#F5A623"/>
+                <Label Text="68% complete · Target: 11/04/2027"
+                       FontSize="12" TextColor="#888"/>
+            </VerticalStackLayout>
+        </Frame>
+
+        <Label Text="Tap + to add a new goal"
+               FontSize="14" TextColor="#888"
+               HorizontalOptions="Center"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
