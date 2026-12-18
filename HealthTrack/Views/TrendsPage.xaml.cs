@@ -1,13 +1,21 @@
-// Lawend Ahmad
+// Author: Lawend Ahmad
 // Student ID: L00213685
-// Date: 23/10/2026
-// Description: Trends page —  view statistics and trends from recorded data
+using HealthTrack.ViewModels;
+
 namespace HealthTrack.Views;
 
 public partial class TrendsPage : ContentPage
 {
-	public TrendsPage()
-	{
-		InitializeComponent();
-	}
+    public TrendsPage(TrendsViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
+
+    protected override async void OnAppearing()
+    {
+        base.OnAppearing();
+        if (BindingContext is TrendsViewModel vm)
+            await vm.LoadCommand.ExecuteAsync(null);
+    }
 }

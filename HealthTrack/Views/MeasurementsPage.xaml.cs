@@ -2,17 +2,22 @@
 // Student ID: L00213685
 // Date: 23/10/2026
 // Description: Measurements page - displays user's health measurements
+using HealthTrack.ViewModels;
+
 namespace HealthTrack.Views;
 
 public partial class MeasurementsPage : ContentPage
 {
-	public MeasurementsPage()
-	{
-		InitializeComponent();
-	}
-
-    private async void OnAddClicked(object sender, EventArgs e)
+    public MeasurementsPage(MeasurementsViewModel viewModel)
     {
-        await DisplayAlert("Add Measurement", "Measurement form coming soon.", "OK");
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
+
+    protected override async void OnAppearing()
+    {
+        base.OnAppearing();
+        if (BindingContext is MeasurementsViewModel vm)
+            await vm.LoadCommand.ExecuteAsync(null);
     }
 }
