@@ -1,16 +1,23 @@
-
 // Author: Lawend Ahmad
 // Student ID: L00213685
-// Date: 23/10/2026
-// Description: User Profile page — view and edit user profile information
+using HealthTrack.ViewModels;
+
 namespace HealthTrack.Views;
 
 public partial class UserProfilePage : ContentPage
 {
-	public UserProfilePage()
-	{
-		InitializeComponent();
-	}
+    public UserProfilePage(UserProfileViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
+
+    protected override async void OnAppearing()
+    {
+        base.OnAppearing();
+        if (BindingContext is UserProfileViewModel vm)
+            await vm.LoadCommand.ExecuteAsync(null);
+    }
 
     private async void OnSettingsClicked(object sender, EventArgs e)
     {
