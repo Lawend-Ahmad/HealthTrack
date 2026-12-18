@@ -3,17 +3,17 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="HealthTrack.Views.MeasurementsPage"
              Title="Health Measurements"
-             BackgroundColor="#F8F9FA">
+             BackgroundColor="#F5F5F5">
 
     <ContentPage.ToolbarItems>
-        <ToolbarItem Text="+" Clicked="OnAddClicked"/>
+        <ToolbarItem Text="+" Command="{Binding SaveCommand}"/>
     </ContentPage.ToolbarItems>
 
     <VerticalStackLayout Padding="16" Spacing="16">
 
         <ScrollView Orientation="Horizontal" HorizontalScrollBarVisibility="Never">
             <HorizontalStackLayout Spacing="8">
-                <Button Text="All" BackgroundColor="#4CAF82" TextColor="White" CornerRadius="20" Padding="12,6"/>
+                <Button Text="All" BackgroundColor="#2E7D32" TextColor="White" CornerRadius="20" Padding="12,6"/>
                 <Button Text="Weight" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
                 <Button Text="Heart Rate" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
                 <Button Text="Blood Pressure" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
