@@ -32,7 +32,6 @@ namespace HealthTrack
             builder.Services.AddTransient<ActivityViewModel>();
             builder.Services.AddTransient<GoalsViewModel>();
             builder.Services.AddTransient<UserProfileViewModel>();
-            builder.Services.AddTransient<SettingsViewModel>();
             builder.Services.AddTransient<TrendsViewModel>();
 
             // Pages

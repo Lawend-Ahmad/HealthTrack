@@ -18,7 +18,7 @@
                        VerticalOptions="Center"/>
                 <Button Grid.Column="1" Text="👤"
                         FontSize="22" BackgroundColor="Transparent"
-                        Clicked="OnProfileClicked"/>
+                        />
             </Grid>
 
             <Frame BackgroundColor="#4CAF82" CornerRadius="16" Padding="16" HasShadow="True">

@@ -72,7 +72,7 @@ namespace HealthTrack.Services
         // UserProfile
         public Task<UserProfile?> GetUserProfileAsync()
         {
-            return _database.Table<UserProfile>().FirstOrDefaultAsync();
+            return _database.Table<UserProfile>().FirstOrDefaultAsync()!;
         }
 
         public Task SaveUserProfileAsync(UserProfile userProfile)

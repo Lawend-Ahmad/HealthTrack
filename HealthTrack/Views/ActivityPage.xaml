@@ -6,7 +6,7 @@
              BackgroundColor="#F8F9FA">
 
     <ContentPage.ToolbarItems>
-        <ToolbarItem Text="+" Clicked="OnAddClicked"/>
+        <ToolbarItem Text="+" Command="{Binding SaveCommand}"/>
     </ContentPage.ToolbarItems>
 
     <VerticalStackLayout Padding="16" Spacing="16">
