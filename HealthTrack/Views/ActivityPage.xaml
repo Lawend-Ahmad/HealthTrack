@@ -3,7 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="HealthTrack.Views.ActivityPage"
              Title="Activity"
-             BackgroundColor="#F8F9FA">
+             BackgroundColor="#F5F5F5">
 
     <ContentPage.ToolbarItems>
         <ToolbarItem Text="+" Command="{Binding SaveCommand}"/>
@@ -13,11 +13,11 @@
 
         <ScrollView Orientation="Horizontal" HorizontalScrollBarVisibility="Never">
             <HorizontalStackLayout Spacing="8">
-                <Button Text="All" BackgroundColor="#4CAF82" TextColor="White" CornerRadius="20" Padding="12,6"/>
-                <Button Text="Walking" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
-                <Button Text="Running" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
-                <Button Text="Cycling" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
-                <Button Text="Gym" BackgroundColor="White" TextColor="#1A1A2E" CornerRadius="20" Padding="12,6"/>
+                <Button Text="All" BackgroundColor="#2E7D32" TextColor="White" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Walking" BackgroundColor="White" TextColor="#1A1A1A" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Running" BackgroundColor="White" TextColor="#1A1A1A" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Cycling" BackgroundColor="White" TextColor="#1A1A1A" CornerRadius="20" Padding="12,6"/>
+                <Button Text="Gym" BackgroundColor="White" TextColor="#1A1A1A" CornerRadius="20" Padding="12,6"/>
             </HorizontalStackLayout>
         </ScrollView>
 
@@ -25,7 +25,7 @@
             <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
                 <Label FontSize="48" HorizontalOptions="Center"/>
                 <Label Text="No activities yet" FontSize="18"
-                       FontAttributes="Bold" TextColor="#1A1A2E"
+                       FontAttributes="Bold" TextColor="#1A1A1A"
                        HorizontalOptions="Center"/>
                 <Label Text="Tap + to log your first activity"
                        FontSize="14" TextColor="#888"

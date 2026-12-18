@@ -2,7 +2,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="HealthTrack.Views.DashboardPage"
-             BackgroundColor="#F8F9FA">
+             BackgroundColor="#F5F5F5">
 
     <ScrollView>
         <VerticalStackLayout Padding="16" Spacing="16">
@@ -21,7 +21,7 @@
                         />
             </Grid>
 
-            <Frame BackgroundColor="#4CAF82" CornerRadius="16" Padding="16" HasShadow="True">
+            <Frame BackgroundColor="#2E7D32" CornerRadius="16" Padding="16" HasShadow="True">
                 <VerticalStackLayout Spacing="4">
                     <Label Text="Today's Activity" FontSize="14" TextColor="White" Opacity="0.8"/>
                     <Label Text="No activity recorded yet" FontSize="18"
@@ -32,7 +32,7 @@
             </Frame>
 
 
-            <Frame BackgroundColor="#6C8EBF" CornerRadius="16" Padding="16" HasShadow="True">
+            <Frame BackgroundColor="#4CAF50" CornerRadius="16" Padding="16" HasShadow="True">
                 <VerticalStackLayout Spacing="4">
                     <Label Text="Latest Measurement" FontSize="14" TextColor="White" Opacity="0.8"/>
                     <Label Text="No measurements recorded" FontSize="18"
@@ -42,7 +42,7 @@
                 </VerticalStackLayout>
             </Frame>
 
-            <Frame BackgroundColor="#F5A623" CornerRadius="16" Padding="16" HasShadow="True">
+            <Frame BackgroundColor="#1B5E20" CornerRadius="16" Padding="16" HasShadow="True">
                 <VerticalStackLayout Spacing="8">
                     <Label Text="Top Goal" FontSize="14" TextColor="White" Opacity="0.8"/>
                     <Label Text="No active goals yet" FontSize="18"

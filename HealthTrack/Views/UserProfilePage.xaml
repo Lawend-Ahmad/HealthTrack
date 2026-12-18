@@ -3,12 +3,12 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="HealthTrack.Views.UserProfilePage"
              Title="User Profile"
-             BackgroundColor="#F8F9FA">
+             BackgroundColor="#F5F5F5">
 
     <ScrollView>
         <VerticalStackLayout Padding="16" Spacing="16">
 
-            <Frame BackgroundColor="#4CAF82" CornerRadius="50"
+            <Frame BackgroundColor="#2E7D32" CornerRadius="50"
                    HeightRequest="80" WidthRequest="80"
                    HorizontalOptions="Center" Padding="0">
                 <Label Text="S" FontSize="36" TextColor="White"
@@ -34,7 +34,7 @@
                     <Label Text="PHYSICAL" FontSize="12" TextColor="#888" FontAttributes="Bold"/>
                     <Entry Placeholder="Height (cm)" Keyboard="Numeric"/>
                     <Entry Placeholder="Weight (kg)" Keyboard="Numeric"/>
-                    <Label x:Name="BmiLabel" Text="BMI: —" FontSize="14" TextColor="#4CAF82"/>
+                    <Label x:Name="BmiLabel" Text="BMI: —" FontSize="14" TextColor="#2E7D32"/>
                 </VerticalStackLayout>
             </Frame>
 
@@ -72,12 +72,12 @@
             <Frame BackgroundColor="White" CornerRadius="16" Padding="16">
                 <VerticalStackLayout Spacing="12">
                     <Button Text=" App Settings" BackgroundColor="Transparent"
-                            TextColor="#1A1A2E" HorizontalOptions="Start"
+                            TextColor="#1A1A1A" HorizontalOptions="Start"
                             Clicked="OnSettingsClicked"/>
                 </VerticalStackLayout>
             </Frame>
 
-            <Button Text="Save Profile" BackgroundColor="#4CAF82"
+            <Button Text="Save Profile" BackgroundColor="#2E7D32"
                     TextColor="White" CornerRadius="12" Padding="16"/>
 
         </VerticalStackLayout>
